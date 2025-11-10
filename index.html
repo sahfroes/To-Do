@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1><span class="icon-check"></span> To-Do Lista</h1>
+    
+    <div class="add-form">
+      <input id="t" type="text" placeholder="Digite o título da tarefa...">
+      <button id="add"><span class="icon-plus"></span> Adicionar</button>
+    </div>
+    
+    <ul id="list">
+      <li class="loading">Carregando tarefas...</li>
+    </ul>
+  </div>
+
+  <!-- Supabase -->
+  <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+
+  <!-- Seu JavaScript -->
+  <script src="JavaScript.js"></script>
+</body>
+</html>
